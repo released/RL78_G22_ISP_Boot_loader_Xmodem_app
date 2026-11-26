@@ -1,0 +1,3 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+/DefaultBuild/RL78_G22_ISP_Boot_loader_Xmodem_app_update.bin -text
